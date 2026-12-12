@@ -1,0 +1,217 @@
+campaign_id,month,channel,campaign_name,impressions,clicks,spend_inr,conversions,revenue_inr
+C01,2025-01,Google Ads,Google Ads Campaign 1,82706,2420,92948,78,140423
+C01,2025-02,Google Ads,Google Ads Campaign 1,80132,2248,85682,70,118359
+C01,2025-03,Google Ads,Google Ads Campaign 1,81039,2217,99200,60,104855
+C01,2025-04,Google Ads,Google Ads Campaign 1,95914,3046,129904,93,188437
+C01,2025-05,Google Ads,Google Ads Campaign 1,79816,2475,99575,67,114475
+C01,2025-06,Google Ads,Google Ads Campaign 1,87075,2669,104940,88,167323
+C01,2025-07,Google Ads,Google Ads Campaign 1,88846,2523,96700,66,114919
+C01,2025-08,Google Ads,Google Ads Campaign 1,97382,2667,107850,88,161275
+C01,2025-09,Google Ads,Google Ads Campaign 1,86833,2646,115554,76,142692
+C01,2025-10,Google Ads,Google Ads Campaign 1,134967,4204,184670,123,249402
+C01,2025-11,Google Ads,Google Ads Campaign 1,118606,3239,143034,89,164286
+C01,2025-12,Google Ads,Google Ads Campaign 1,79612,2341,103524,77,153147
+C02,2025-01,Google Ads,Google Ads Campaign 2,96727,2785,118839,87,171893
+C02,2025-02,Google Ads,Google Ads Campaign 2,103563,2877,124801,75,144341
+C02,2025-03,Google Ads,Google Ads Campaign 2,95407,3066,137062,89,160889
+C02,2025-04,Google Ads,Google Ads Campaign 2,95997,2302,95943,63,107624
+C02,2025-05,Google Ads,Google Ads Campaign 2,79283,2398,93249,68,123056
+C02,2025-06,Google Ads,Google Ads Campaign 2,101555,2485,103309,81,161340
+C02,2025-07,Google Ads,Google Ads Campaign 2,100126,3109,124791,96,172583
+C02,2025-08,Google Ads,Google Ads Campaign 2,101905,3245,126774,90,157574
+C02,2025-09,Google Ads,Google Ads Campaign 2,84064,2343,100160,67,111656
+C02,2025-10,Google Ads,Google Ads Campaign 2,129270,3477,147971,131,251583
+C02,2025-11,Google Ads,Google Ads Campaign 2,133108,3858,167746,101,201780
+C02,2025-12,Google Ads,Google Ads Campaign 2,99048,3084,137244,94,170386
+C03,2025-01,Google Ads,Google Ads Campaign 3,73187,1780,68290,50,86252
+C03,2025-02,Google Ads,Google Ads Campaign 3,66977,1623,61352,44,74911
+C03,2025-03,Google Ads,Google Ads Campaign 3,67474,1620,73133,54,92878
+C03,2025-04,Google Ads,Google Ads Campaign 3,65124,1739,71053,47,93018
+C03,2025-05,Google Ads,Google Ads Campaign 3,80760,2238,93692,59,100465
+C03,2025-06,Google Ads,Google Ads Campaign 3,67031,1744,78065,48,80330
+C03,2025-07,Google Ads,Google Ads Campaign 3,79871,2255,88015,73,122275
+C03,2025-08,Google Ads,Google Ads Campaign 3,70946,2271,102312,78,137405
+C03,2025-09,Google Ads,Google Ads Campaign 3,67539,1702,75371,55,107428
+C03,2025-10,Google Ads,Google Ads Campaign 3,96798,2485,110872,94,186164
+C03,2025-11,Google Ads,Google Ads Campaign 3,111378,3416,150355,97,180083
+C03,2025-12,Google Ads,Google Ads Campaign 3,67304,1618,61540,47,82762
+C04,2025-01,Meta Ads,Meta Ads Campaign 1,132257,2473,75296,70,106918
+C04,2025-02,Meta Ads,Meta Ads Campaign 1,111602,1942,51405,40,52688
+C04,2025-03,Meta Ads,Meta Ads Campaign 1,120655,2567,76769,61,88012
+C04,2025-04,Meta Ads,Meta Ads Campaign 1,126782,2108,60919,58,85784
+C04,2025-05,Meta Ads,Meta Ads Campaign 1,125055,2360,61831,63,85245
+C04,2025-06,Meta Ads,Meta Ads Campaign 1,126824,2750,75395,63,96081
+C04,2025-07,Meta Ads,Meta Ads Campaign 1,124170,2125,55061,43,65074
+C04,2025-08,Meta Ads,Meta Ads Campaign 1,127022,2157,64339,61,88086
+C04,2025-09,Meta Ads,Meta Ads Campaign 1,111105,2141,55523,41,62805
+C04,2025-10,Meta Ads,Meta Ads Campaign 1,176246,3375,102695,78,117318
+C04,2025-11,Meta Ads,Meta Ads Campaign 1,185176,3213,85498,70,92914
+C04,2025-12,Meta Ads,Meta Ads Campaign 1,119342,2103,57930,43,65136
+C05,2025-01,Meta Ads,Meta Ads Campaign 2,84762,1650,49935,38,57644
+C05,2025-02,Meta Ads,Meta Ads Campaign 2,85882,1647,46332,31,42880
+C05,2025-03,Meta Ads,Meta Ads Campaign 2,77679,1256,37272,26,36207
+C05,2025-04,Meta Ads,Meta Ads Campaign 2,91639,1770,47835,42,59451
+C05,2025-05,Meta Ads,Meta Ads Campaign 2,93160,1560,44206,33,44138
+C05,2025-06,Meta Ads,Meta Ads Campaign 2,92851,1768,50115,46,69712
+C05,2025-07,Meta Ads,Meta Ads Campaign 2,84378,1657,46447,39,56704
+C05,2025-08,Meta Ads,Meta Ads Campaign 2,84612,1623,45244,45,65510
+C05,2025-09,Meta Ads,Meta Ads Campaign 2,95536,2055,54773,50,76205
+C05,2025-10,Meta Ads,Meta Ads Campaign 2,137163,2322,60095,54,69136
+C05,2025-11,Meta Ads,Meta Ads Campaign 2,114783,1901,55032,50,75558
+C05,2025-12,Meta Ads,Meta Ads Campaign 2,76941,1556,44964,32,48230
+C06,2025-01,Meta Ads,Meta Ads Campaign 3,129210,2788,76475,66,101452
+C06,2025-02,Meta Ads,Meta Ads Campaign 3,155149,2648,73128,63,85362
+C06,2025-03,Meta Ads,Meta Ads Campaign 3,128201,2303,67349,44,62265
+C06,2025-04,Meta Ads,Meta Ads Campaign 3,138558,2251,60903,56,78592
+C06,2025-05,Meta Ads,Meta Ads Campaign 3,122638,2669,79041,76,97989
+C06,2025-06,Meta Ads,Meta Ads Campaign 3,131156,2147,63470,46,59628
+C06,2025-07,Meta Ads,Meta Ads Campaign 3,137788,2941,87601,63,82014
+C06,2025-08,Meta Ads,Meta Ads Campaign 3,158819,3081,89725,61,77842
+C06,2025-09,Meta Ads,Meta Ads Campaign 3,149044,2768,70876,78,112136
+C06,2025-10,Meta Ads,Meta Ads Campaign 3,223075,3709,111251,73,109615
+C06,2025-11,Meta Ads,Meta Ads Campaign 3,201727,3647,103199,102,136170
+C06,2025-12,Meta Ads,Meta Ads Campaign 3,125386,2401,63711,48,62649
+C07,2025-01,Email Marketing,Email Marketing Campaign 1,20726,1075,4132,71,81620
+C07,2025-02,Email Marketing,Email Marketing Campaign 1,22763,1130,4381,54,61565
+C07,2025-03,Email Marketing,Email Marketing Campaign 1,19453,1144,4622,60,71636
+C07,2025-04,Email Marketing,Email Marketing Campaign 1,25731,1248,5310,72,86313
+C07,2025-05,Email Marketing,Email Marketing Campaign 1,25048,1333,5339,85,111841
+C07,2025-06,Email Marketing,Email Marketing Campaign 1,21688,1311,5460,82,96524
+C07,2025-07,Email Marketing,Email Marketing Campaign 1,21721,1034,3829,51,64148
+C07,2025-08,Email Marketing,Email Marketing Campaign 1,21093,1042,3821,71,91513
+C07,2025-09,Email Marketing,Email Marketing Campaign 1,23927,1229,4662,67,79748
+C07,2025-10,Email Marketing,Email Marketing Campaign 1,29615,1602,6104,113,148417
+C07,2025-11,Email Marketing,Email Marketing Campaign 1,33472,1699,7428,94,109564
+C07,2025-12,Email Marketing,Email Marketing Campaign 1,19355,1026,4083,61,68822
+C08,2025-01,Email Marketing,Email Marketing Campaign 2,32922,1682,6175,96,104640
+C08,2025-02,Email Marketing,Email Marketing Campaign 2,33126,1714,6489,106,127942
+C08,2025-03,Email Marketing,Email Marketing Campaign 2,41571,2394,9989,165,193624
+C08,2025-04,Email Marketing,Email Marketing Campaign 2,36648,2308,8584,150,185155
+C08,2025-05,Email Marketing,Email Marketing Campaign 2,33373,2020,8713,127,159527
+C08,2025-06,Email Marketing,Email Marketing Campaign 2,42286,2074,8335,124,158767
+C08,2025-07,Email Marketing,Email Marketing Campaign 2,42199,2548,10363,176,218925
+C08,2025-08,Email Marketing,Email Marketing Campaign 2,40907,2067,7492,105,122489
+C08,2025-09,Email Marketing,Email Marketing Campaign 2,34082,2063,8348,130,159938
+C08,2025-10,Email Marketing,Email Marketing Campaign 2,59102,3240,11672,217,273329
+C08,2025-11,Email Marketing,Email Marketing Campaign 2,56114,3118,12869,154,193551
+C08,2025-12,Email Marketing,Email Marketing Campaign 2,35790,1717,6545,112,126476
+C09,2025-01,Email Marketing,Email Marketing Campaign 3,53586,2941,11487,174,216471
+C09,2025-02,Email Marketing,Email Marketing Campaign 3,50649,2883,11861,143,159499
+C09,2025-03,Email Marketing,Email Marketing Campaign 3,43432,2563,9850,157,170029
+C09,2025-04,Email Marketing,Email Marketing Campaign 3,40713,2083,8618,134,166450
+C09,2025-05,Email Marketing,Email Marketing Campaign 3,43951,2429,9647,143,158507
+C09,2025-06,Email Marketing,Email Marketing Campaign 3,52432,2623,11495,184,199492
+C09,2025-07,Email Marketing,Email Marketing Campaign 3,46316,2791,12209,164,187694
+C09,2025-08,Email Marketing,Email Marketing Campaign 3,42811,2669,10058,165,183812
+C09,2025-09,Email Marketing,Email Marketing Campaign 3,47232,2950,10932,199,239217
+C09,2025-10,Email Marketing,Email Marketing Campaign 3,75887,4428,16760,307,367378
+C09,2025-11,Email Marketing,Email Marketing Campaign 3,58303,2729,10897,160,184394
+C09,2025-12,Email Marketing,Email Marketing Campaign 3,41839,2193,8449,149,160982
+C10,2025-01,Influencer Marketing,Influencer Marketing Campaign 1,81847,870,89698,14,31761
+C10,2025-02,Influencer Marketing,Influencer Marketing Campaign 1,69606,803,74650,14,29924
+C10,2025-03,Influencer Marketing,Influencer Marketing Campaign 1,71185,835,75757,10,19327
+C10,2025-04,Influencer Marketing,Influencer Marketing Campaign 1,81748,917,94704,12,24019
+C10,2025-05,Influencer Marketing,Influencer Marketing Campaign 1,74534,811,75093,14,31659
+C10,2025-06,Influencer Marketing,Influencer Marketing Campaign 1,81242,1013,104192,17,36051
+C10,2025-07,Influencer Marketing,Influencer Marketing Campaign 1,79183,821,81619,12,26473
+C10,2025-08,Influencer Marketing,Influencer Marketing Campaign 1,77510,870,75194,15,29152
+C10,2025-09,Influencer Marketing,Influencer Marketing Campaign 1,73670,842,76754,13,29900
+C10,2025-10,Influencer Marketing,Influencer Marketing Campaign 1,99970,1255,114475,19,39057
+C10,2025-11,Influencer Marketing,Influencer Marketing Campaign 1,96969,1045,93474,18,37777
+C10,2025-12,Influencer Marketing,Influencer Marketing Campaign 1,68050,916,95660,13,25332
+C11,2025-01,Influencer Marketing,Influencer Marketing Campaign 2,38230,437,38119,5,9992
+C11,2025-02,Influencer Marketing,Influencer Marketing Campaign 2,44492,595,59347,8,16510
+C11,2025-03,Influencer Marketing,Influencer Marketing Campaign 2,43897,507,46606,6,12039
+C11,2025-04,Influencer Marketing,Influencer Marketing Campaign 2,49696,529,50289,8,18019
+C11,2025-05,Influencer Marketing,Influencer Marketing Campaign 2,39868,445,40148,6,12463
+C11,2025-06,Influencer Marketing,Influencer Marketing Campaign 2,49517,656,66967,7,13324
+C11,2025-07,Influencer Marketing,Influencer Marketing Campaign 2,46321,621,58679,9,17010
+C11,2025-08,Influencer Marketing,Influencer Marketing Campaign 2,42163,570,57676,9,20685
+C11,2025-09,Influencer Marketing,Influencer Marketing Campaign 2,40293,426,37672,6,13058
+C11,2025-10,Influencer Marketing,Influencer Marketing Campaign 2,71563,915,89486,15,31231
+C11,2025-11,Influencer Marketing,Influencer Marketing Campaign 2,64170,663,66541,8,18210
+C11,2025-12,Influencer Marketing,Influencer Marketing Campaign 2,45484,513,45108,6,12943
+C12,2025-01,Influencer Marketing,Influencer Marketing Campaign 3,63111,659,62910,10,20529
+C12,2025-02,Influencer Marketing,Influencer Marketing Campaign 3,65499,809,69330,11,22918
+C12,2025-03,Influencer Marketing,Influencer Marketing Campaign 3,81255,1017,104030,15,29829
+C12,2025-04,Influencer Marketing,Influencer Marketing Campaign 3,66002,901,89098,12,22789
+C12,2025-05,Influencer Marketing,Influencer Marketing Campaign 3,71385,901,84225,12,26043
+C12,2025-06,Influencer Marketing,Influencer Marketing Campaign 3,80531,887,76413,12,24799
+C12,2025-07,Influencer Marketing,Influencer Marketing Campaign 3,75333,822,82729,13,27326
+C12,2025-08,Influencer Marketing,Influencer Marketing Campaign 3,65105,891,81457,15,29804
+C12,2025-09,Influencer Marketing,Influencer Marketing Campaign 3,65453,846,77073,14,29375
+C12,2025-10,Influencer Marketing,Influencer Marketing Campaign 3,93847,1032,96413,16,36615
+C12,2025-11,Influencer Marketing,Influencer Marketing Campaign 3,92575,1075,96261,19,37042
+C12,2025-12,Influencer Marketing,Influencer Marketing Campaign 3,61819,643,59781,11,24872
+C13,2025-01,SEO / Content,SEO / Content Campaign 1,68923,3113,719,81,121448
+C13,2025-02,SEO / Content,SEO / Content Campaign 1,67814,2912,719,66,109072
+C13,2025-03,SEO / Content,SEO / Content Campaign 1,57788,2224,719,58,86661
+C13,2025-04,SEO / Content,SEO / Content Campaign 1,51027,1906,719,50,87288
+C13,2025-05,SEO / Content,SEO / Content Campaign 1,53201,2424,719,59,91693
+C13,2025-06,SEO / Content,SEO / Content Campaign 1,65757,2884,719,78,113549
+C13,2025-07,SEO / Content,SEO / Content Campaign 1,59494,2288,719,74,111130
+C13,2025-08,SEO / Content,SEO / Content Campaign 1,57529,2575,719,58,91144
+C13,2025-09,SEO / Content,SEO / Content Campaign 1,65582,2833,719,64,92873
+C13,2025-10,SEO / Content,SEO / Content Campaign 1,75548,3402,1043,85,142726
+C13,2025-11,SEO / Content,SEO / Content Campaign 1,97356,3706,1043,94,164167
+C13,2025-12,SEO / Content,SEO / Content Campaign 1,62076,2305,719,70,107889
+C14,2025-01,SEO / Content,SEO / Content Campaign 2,33537,1444,472,47,77215
+C14,2025-02,SEO / Content,SEO / Content Campaign 2,44642,1530,472,38,60498
+C14,2025-03,SEO / Content,SEO / Content Campaign 2,44802,2036,472,54,82098
+C14,2025-04,SEO / Content,SEO / Content Campaign 2,38574,1539,472,50,74927
+C14,2025-05,SEO / Content,SEO / Content Campaign 2,42979,1842,472,58,97863
+C14,2025-06,SEO / Content,SEO / Content Campaign 2,40670,1542,472,40,62231
+C14,2025-07,SEO / Content,SEO / Content Campaign 2,42739,1493,472,36,60513
+C14,2025-08,SEO / Content,SEO / Content Campaign 2,36415,1266,472,28,45271
+C14,2025-09,SEO / Content,SEO / Content Campaign 2,37343,1708,472,55,96585
+C14,2025-10,SEO / Content,SEO / Content Campaign 2,53104,1859,685,43,68779
+C14,2025-11,SEO / Content,SEO / Content Campaign 2,60729,2390,685,59,92829
+C14,2025-12,SEO / Content,SEO / Content Campaign 2,40825,1718,472,52,88973
+C15,2025-01,SEO / Content,SEO / Content Campaign 3,50432,2223,682,57,92419
+C15,2025-02,SEO / Content,SEO / Content Campaign 3,54730,2345,682,57,86593
+C15,2025-03,SEO / Content,SEO / Content Campaign 3,52552,1883,682,60,97502
+C15,2025-04,SEO / Content,SEO / Content Campaign 3,53934,2090,682,70,112164
+C15,2025-05,SEO / Content,SEO / Content Campaign 3,52313,2286,682,67,117726
+C15,2025-06,SEO / Content,SEO / Content Campaign 3,50110,1989,682,62,105956
+C15,2025-07,SEO / Content,SEO / Content Campaign 3,63972,2206,682,56,82776
+C15,2025-08,SEO / Content,SEO / Content Campaign 3,51600,2356,682,68,118160
+C15,2025-09,SEO / Content,SEO / Content Campaign 3,54718,2429,682,66,100530
+C15,2025-10,SEO / Content,SEO / Content Campaign 3,89378,4053,990,95,154922
+C15,2025-11,SEO / Content,SEO / Content Campaign 3,85472,3129,990,83,123274
+C15,2025-12,SEO / Content,SEO / Content Campaign 3,51845,1921,682,55,90668
+C16,2025-01,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,20569,1365,8482,53,56110
+C16,2025-02,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,21958,1673,10134,62,62762
+C16,2025-03,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,23345,1658,10224,62,63612
+C16,2025-04,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,25515,1737,9970,72,86378
+C16,2025-05,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,22746,1623,9459,70,82609
+C16,2025-06,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,27694,1859,10478,91,94167
+C16,2025-07,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,20530,1610,9512,81,87428
+C16,2025-08,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,26871,1858,10395,67,74459
+C16,2025-09,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,25120,1974,10870,93,99657
+C16,2025-10,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,34996,2189,12564,99,118167
+C16,2025-11,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,30847,2153,13705,114,117809
+C16,2025-12,WhatsApp Campaigns,WhatsApp Campaigns Campaign 1,21403,1697,11150,75,75130
+C17,2025-01,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,44245,3472,21333,176,180445
+C17,2025-02,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,49710,3189,18768,163,191104
+C17,2025-03,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,41430,2654,15604,120,128926
+C17,2025-04,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,40607,2626,16464,136,135869
+C17,2025-05,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,46641,3517,19152,179,181846
+C17,2025-06,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,47151,3350,20610,139,150455
+C17,2025-07,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,46919,3211,19878,141,153187
+C17,2025-08,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,39238,2844,17028,114,132010
+C17,2025-09,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,49630,3430,19261,152,154060
+C17,2025-10,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,58988,4043,22277,177,195095
+C17,2025-11,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,57241,4170,22929,205,238021
+C17,2025-12,WhatsApp Campaigns,WhatsApp Campaigns Campaign 2,45942,2785,16723,119,142703
+C18,2025-01,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,24450,1966,12343,99,102228
+C18,2025-02,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,25276,1765,11557,92,94421
+C18,2025-03,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,23995,1896,10387,80,92508
+C18,2025-04,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,19824,1552,8892,78,79683
+C18,2025-05,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,22099,1741,9836,70,77092
+C18,2025-06,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,20886,1258,7068,48,57408
+C18,2025-07,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,23275,1822,10207,91,92393
+C18,2025-08,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,22288,1623,9464,83,92307
+C18,2025-09,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,22615,1764,9747,95,107212
+C18,2025-10,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,31007,2364,13516,127,141861
+C18,2025-11,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,30680,2318,13747,90,103823
+C18,2025-12,WhatsApp Campaigns,WhatsApp Campaigns Campaign 3,19092,1464,8351,69,83247
